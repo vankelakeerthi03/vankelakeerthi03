@@ -1,0 +1,479 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Keerthi Vankela | Software Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+
+:root{
+ --pink:#f472e9;
+ --purple:#a855f7;
+ --violet:#7c3aed;
+ --bg:#080510;
+ --muted:#b6a8c9;
+}
+
+body{
+ background:var(--bg);
+ color:white;
+ font-family:'Outfit',sans-serif;
+ overflow-x:hidden;
+}
+
+body::before{
+ content:"";
+ position:fixed;
+ inset:0;
+ z-index:-2;
+ background:
+ radial-gradient(ellipse at 15% 20%,#581c8750,transparent 40%),
+ radial-gradient(ellipse at 85% 40%,#be185d28,transparent 40%),
+ radial-gradient(ellipse at 50% 90%,#4c1d9550,transparent 45%),
+ #080510;
+}
+
+body::after{
+ content:"";
+ position:fixed;
+ inset:0;
+ z-index:-1;
+ pointer-events:none;
+ opacity:.12;
+ background-image:radial-gradient(#ffffff 0.7px,transparent 0.7px);
+ background-size:35px 35px;
+}
+
+a{text-decoration:none;color:inherit}
+
+nav{
+ position:fixed;
+ top:18px;
+ left:50%;
+ transform:translateX(-50%);
+ width:min(92%,1000px);
+ padding:15px 25px;
+ border:1px solid #ffffff20;
+ border-radius:50px;
+ background:#100a1edb;
+ backdrop-filter:blur(20px);
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ z-index:100;
+}
+
+.logo{
+ font-family:'Space Grotesk';
+ font-size:22px;
+ font-weight:700;
+ color:var(--pink);
+}
+
+.nav-links{display:flex;gap:25px}
+.nav-links a{
+ color:#d5c8e6;
+ font-size:14px;
+ transition:.3s;
+}
+.nav-links a:hover{color:var(--pink);text-shadow:0 0 15px var(--pink)}
+
+.hero{
+ min-height:100vh;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ text-align:center;
+ padding:130px 20px 80px;
+}
+
+.hero-content{max-width:850px}
+
+.tag{
+ display:inline-block;
+ padding:9px 20px;
+ border:1px solid #c084fc65;
+ border-radius:50px;
+ color:#e9a9ff;
+ background:#9333ea17;
+ margin-bottom:28px;
+ font-size:13px;
+ letter-spacing:2px;
+}
+
+.avatar{
+ width:145px;
+ height:145px;
+ object-fit:cover;
+ border-radius:50%;
+ border:3px solid var(--purple);
+ padding:5px;
+ box-shadow:0 0 25px #a855f7,0 0 65px #a855f755;
+ margin-bottom:25px;
+}
+
+h1{
+ font-family:'Space Grotesk';
+ font-size:clamp(42px,8vw,83px);
+ font-weight:700;
+ line-height:1.12;
+}
+
+.gradient-text{
+ background:linear-gradient(90deg,#fff,#e879f9,#a78bfa,#f472b6);
+ background-size:200%;
+ -webkit-background-clip:text;
+ color:transparent;
+ animation:gradient 5s linear infinite;
+}
+
+@keyframes gradient{
+ to{background-position:200% center}
+}
+
+.hero h2{
+ color:#d8c6e9;
+ font-size:clamp(17px,3vw,25px);
+ font-weight:400;
+ margin:18px 0;
+}
+
+.hero p{
+ max-width:650px;
+ margin:0 auto;
+ color:var(--muted);
+ line-height:1.9;
+ font-size:16px;
+}
+
+.buttons{
+ display:flex;
+ justify-content:center;
+ flex-wrap:wrap;
+ gap:15px;
+ margin-top:35px;
+}
+
+.btn{
+ padding:14px 26px;
+ border-radius:40px;
+ font-weight:600;
+ font-size:14px;
+ border:1px solid #b35aff80;
+ background:linear-gradient(110deg,#9333ea,#c026d3);
+ box-shadow:0 0 20px #9333ea45;
+ transition:.3s;
+ cursor:pointer;
+}
+
+.btn:hover{
+ transform:translateY(-5px) scale(1.04);
+ box-shadow:0 0 20px #d946ef,0 0 45px #9333ea85;
+}
+
+.btn-outline{background:transparent;color:#f0c7ff}
+.btn-outline:hover{background:#9333ea25}
+
+section{
+ max-width:1100px;
+ margin:auto;
+ padding:100px 25px;
+}
+
+.section-heading{
+ text-align:center;
+ margin-bottom:55px;
+}
+
+.section-heading small{
+ color:var(--pink);
+ letter-spacing:4px;
+ font-size:12px;
+}
+
+.section-heading h2{
+ font-family:'Space Grotesk';
+ font-size:clamp(32px,5vw,48px);
+ margin-top:12px;
+}
+
+.section-heading h2 span{color:var(--pink)}
+
+.about-card,.project-card,.skill-card,.contact-card{
+ background:linear-gradient(135deg,#1c102bdf,#100b1de8);
+ border:1px solid #a855f735;
+ border-radius:22px;
+ padding:32px;
+ transition:.35s;
+}
+
+.about-card:hover,.project-card:hover,.skill-card:hover,.contact-card:hover{
+ transform:translateY(-8px);
+ border-color:#d946ef;
+ box-shadow:0 12px 45px #9333ea25;
+}
+
+.about-card p{
+ color:var(--muted);
+ line-height:2;
+ font-size:16px;
+}
+
+.skills-grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+ gap:18px;
+}
+
+.skill-card{
+ text-align:center;
+ color:#f1dafa;
+ font-weight:600;
+ padding:28px 12px;
+}
+
+.skill-card span{
+ display:block;
+ font-size:30px;
+ margin-bottom:13px;
+}
+
+.projects{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(270px,1fr));
+ gap:22px;
+}
+
+.project-card h3{
+ color:#f0abfc;
+ font-size:23px;
+ margin-bottom:15px;
+}
+
+.project-card p{
+ color:var(--muted);
+ line-height:1.8;
+ margin-bottom:20px;
+}
+
+.project-card .tech{
+ color:#d8a6f9;
+ font-size:13px;
+ margin-bottom:20px;
+}
+
+.project-link{
+ display:inline-block;
+ color:#f0abfc;
+ border-bottom:1px solid #d946ef;
+ padding-bottom:5px;
+ transition:.3s;
+}
+
+.project-link:hover{
+ color:white;
+ text-shadow:0 0 15px var(--pink);
+}
+
+.contact-card{text-align:center}
+.contact-card p{
+ color:var(--muted);
+ margin:15px 0 25px;
+ line-height:1.8;
+}
+
+footer{
+ text-align:center;
+ padding:35px 15px;
+ border-top:1px solid #a855f725;
+ color:#a99bbd;
+ font-size:14px;
+}
+
+footer span{color:var(--pink)}
+
+.reveal{
+ opacity:0;
+ transform:translateY(35px);
+ transition:opacity .8s,transform .8s;
+}
+.reveal.visible{
+ opacity:1;
+ transform:translateY(0);
+}
+
+.sparkle{
+ position:fixed;
+ pointer-events:none;
+ z-index:200;
+ width:7px;
+ height:7px;
+ border-radius:50%;
+ background:#f0abfc;
+ box-shadow:0 0 12px #e879f9,0 0 25px #a855f7;
+ animation:disappear .8s forwards;
+}
+
+@keyframes disappear{
+ to{opacity:0;transform:translateY(-25px) scale(0)}
+}
+
+@media(max-width:650px){
+ nav{padding:13px 17px}
+ .nav-links{gap:11px}
+ .nav-links a{font-size:11px}
+ .logo{font-size:17px}
+ section{padding:75px 18px}
+ .about-card,.project-card{padding:24px}
+}
+
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{
+  scroll-behavior:auto!important;
+  animation:none!important;
+  transition:none!important;
+ }
+ .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+ <a class="logo" href="#home">K.</a>
+ <div class="nav-links">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+ </div>
+</nav>
+
+<header class="hero" id="home">
+ <div class="hero-content">
+  <div class="tag">✦ WELCOME TO MY DIGITAL WORLD ✦</div>
+  <br>
+  <img class="avatar" src="keerthi-neon-avatar.png" alt="Keerthi profile">
+  <h1>Hi, I'm <span class="gradient-text">Keerthi</span></h1>
+  <h2>Software Developer | Creative Thinker</h2>
+  <p>
+   I love transforming ideas into beautiful digital experiences.
+   Exploring technology, building applications and growing
+   through every line of code.
+  </p>
+  <div class="buttons">
+   <a class="btn" href="#projects">Explore My Work ↗</a>
+   <a class="btn btn-outline" href="#about">Discover More</a>
+  </div>
+ </div>
+</header>
+
+<section id="about">
+ <div class="section-heading reveal">
+  <small>GET TO KNOW ME</small>
+  <h2>About <span>Me</span></h2>
+ </div>
+ <div class="about-card reveal">
+  <p>
+   Hello! I'm Keerthi Vankela, a 2026 Computer Science and
+   Engineering graduate passionate about software development
+   and web technologies.
+   <br><br>
+   I enjoy learning new technologies, solving problems and
+   creating applications that provide meaningful experiences.
+   My goal is to continuously improve my skills and grow as a
+   software developer.
+  </p>
+ </div>
+</section>
+
+<section id="skills">
+ <div class="section-heading reveal">
+  <small>WHAT I WORK WITH</small>
+  <h2>My <span>Skills</span></h2>
+ </div>
+ <div class="skills-grid">
+  <div class="skill-card reveal"><span>🐍</span>Python</div>
+  <div class="skill-card reveal"><span>🗄️</span>SQL</div>
+  <div class="skill-card reveal"><span>⚡</span>JavaScript</div>
+  <div class="skill-card reveal"><span>⚛️</span>React JS</div>
+  <div class="skill-card reveal"><span>🌐</span>HTML</div>
+  <div class="skill-card reveal"><span>🎨</span>CSS</div>
+ </div>
+</section>
+
+<section id="projects">
+ <div class="section-heading reveal">
+  <small>MY CREATIONS</small>
+  <h2>Featured <span>Projects</span></h2>
+ </div>
+ <div class="projects">
+  <div class="project-card reveal">
+   <h3>💊 MedEase</h3>
+   <p>
+    An online pharmacy platform with medicine ordering,
+    pharmacy management and order tracking features.
+   </p>
+   <div class="tech">React JS · Django · Python · SQL</div>
+   <a class="project-link" href="https://github.com/vankelakeerthi03/MedEase" target="_blank" rel="noopener">Explore Project ↗</a>
+  </div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="section-heading reveal">
+  <small>LET'S CONNECT</small>
+  <h2>Get In <span>Touch</span></h2>
+ </div>
+ <div class="contact-card reveal">
+  <h2>Have an opportunity or idea?</h2>
+  <p>I'd love to connect, collaborate and explore new possibilities.</p>
+  <div class="buttons">
+   <a class="btn" href="mailto:vankelakeerthi0313@gmail.com">✉ Email Me</a>
+   <a class="btn btn-outline" href="https://github.com/vankelakeerthi03" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <p>Designed with <span>♥</span> by Keerthi Vankela</p>
+ <p style="margin-top:9px">© 2026 · Code · Create · Innovate</p>
+</footer>
+
+<script>
+const observer = new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){
+   entry.target.classList.add('visible');
+   observer.unobserve(entry.target);
+  }
+ });
+},{threshold:0.12});
+
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+let lastSparkle=0;
+
+document.addEventListener('mousemove',e=>{
+ const now=Date.now();
+ if(now-lastSparkle<45)return;
+ lastSparkle=now;
+
+ const sparkle=document.createElement('span');
+ sparkle.className='sparkle';
+ sparkle.style.left=e.clientX+'px';
+ sparkle.style.top=e.clientY+'px';
+ document.body.appendChild(sparkle);
+
+ setTimeout(()=>sparkle.remove(),800);
+});
+</script>
+
+</body>
+</html>
