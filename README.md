@@ -1,140 +1,190 @@
 <div align="center">
 
-<a href="https://vankelakeerthi03.github.io/">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:54158C,100:FF2E93&height=230&section=header&text=KEERTHI%20VANKELA&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20B.TECH%20CSE%20%2726&descSize=16&descAlignY=62" width="100%" alt="Keerthi Vankela Banner"/>
-</a>
+  <!-- Animated Gradient Header Banner (Clickable -> Portfolio) -->
+  <a href="https://vankelakeerthi03.github.io/" target="_blank">
+    <img src="https://vercel.app" alt="Keerthi Vankela Header Banner" width="100%" />
+  </a>
 
-<br/>
+  <!-- Typing SVG Subtitle (Clickable -> GitHub Profile) -->
+  <a href="https://github.com/vankelakeerthi03" target="_blank">
+    <img src="https://demolab.com" alt="Typing Subtitle" />
+  </a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2400&pause=700&color=FF4DA6&center=true&vCenter=true&width=640&lines=Python+%7C+SQL+%7C+JavaScript+%7C+React;Building+Full-Stack+Web+Apps;Backend+Development+with+Django;Open+to+Software+Developer+Roles"/>
+  <br/>
 
-<br/>
-
-<a href="https://vankelakeerthi03.github.io/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-FF2E93?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-</a>
-<a href="mailto:vankelakeerthi0313@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-7B2CBF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-<a href="https://github.com/vankelakeerthi03">
-  <img src="https://img.shields.io/badge/GITHUB-171515?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
+  <!-- Clickable Navigation & Contact Badges -->
+  <p>
+    <a href="https://vankelakeerthi03.github.io/" target="_blank">
+      <img src="https://shields.io" alt="Live Portfolio" />
+    </a>
+    &nbsp;
+    <a href="https://github.com/vankelakeerthi03" target="_blank">
+      <img src="https://shields.io" alt="GitHub" />
+    </a>
+    &nbsp;
+    <a href="https://linkedin.com" target="_blank">
+      <img src="https://shields.io" alt="LinkedIn" />
+    </a>
+    &nbsp;
+    <a href="mailto:vankelakeerthi0313@gmail.com">
+      <img src="https://shields.io" alt="Email" />
+    </a>
+  </p>
 
 </div>
 
+<!-- Neon Divider -->
+<a href="https://github.com/vankelakeerthi03" target="_blank">
+  <img src="https://vercel.app" width="100%" alt="Neon Divider" />
+</a>
+
 <br/>
 
+<!-- About Me & Avatar Section -->
 <table>
   <tr>
-    <td width="210" align="center" valign="middle">
-      <img src="keerthi-neon-avatar.png" width="175" alt="Keerthi Vankela Avatar"/>
+    <td width="32%" align="center" valign="middle">
+      <a href="https://github.com/vankelakeerthi03" target="_blank">
+        <img src="https://github.com" width="210" alt="Keerthi Vankela Avatar" />
+      </a>
+      <br/>
+      <a href="https://vankelakeerthi03.github.io/" target="_blank">
+        <img src="https://shields.io" alt="B.Tech CSE 2026" />
+      </a>
     </td>
-    <td valign="middle">
-      <h3>💜 About Me</h3>
+    <td width="68%" valign="top">
+      <h3><a href="https://vankelakeerthi03.github.io/" target="_blank">✦ ABOUT ME</a></h3>
       <p>
-        I'm a <strong>B.Tech Computer Science &amp; Engineering graduate (2026)</strong> focused on building clean, practical web applications. I enjoy turning real-world workflows into responsive frontends and reliable backend APIs.
+        I'm <b>Keerthi Vankela</b>, a <b>B.Tech Computer Science & Engineering graduate (2026)</b> focused on building clean, practical web applications. I enjoy turning real-world workflows into responsive user interfaces and structured backend APIs.
       </p>
       <ul>
-        <li>💻 <strong>Core Focus:</strong> Full-stack web development &amp; backend engineering with Django</li>
-        <li>🚀 <strong>Featured Build:</strong> <strong>MedEase</strong> — Online Medicine Shopping Platform</li>
-        <li>🎯 <strong>Goal:</strong> Entry-level Software Developer role where I can ship and learn fast</li>
+        <li>💻 <b>Core Focus:</b> Full-stack web development with Python, Django, Django REST Framework, and React.js</li>
+        <li>🏢 <b>Internship Experience:</b> Full Stack Development Intern at <b>SmartBridge Educational Services</b></li>
+        <li>🚀 <b>Featured Build:</b> <b>MedEase</b> — Online Pharmacy Platform</li>
+        <li>🎯 <b>Career Goal:</b> Entry-level Software Developer role where I can ship reliable code and grow fast</li>
       </ul>
     </td>
   </tr>
 </table>
 
----
+<br/>
 
-## ⚡ Tech Stack
+<!-- Neon Divider -->
+<a href="https://vankelakeerthi03.github.io/" target="_blank">
+  <img src="https://vercel.app" width="100%" alt="Neon Divider" />
+</a>
 
+<!-- Tech Stack Section -->
 <div align="center">
-
-**Languages &amp; Core**  
-<a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-090014?style=for-the-badge&logo=python&logoColor=FF4DA6" alt="Python"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-090014?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/></a>
-<a href="https://www.mysql.com/"><img src="https://img.shields.io/badge/SQL-090014?style=for-the-badge&logo=mysql&logoColor=BC6FF1" alt="SQL"/></a>
+  <h3><a href="https://vankelakeerthi03.github.io/" target="_blank">⚡ TECH STACK & TOOLS</a></h3>
+  <p>
+    <a href="https://python.org" target="_blank">
+      <img src="https://shields.io" alt="Python" />
+    </a>
+    <a href="https://djangoproject.com" target="_blank">
+      <img src="https://shields.io" alt="Django" />
+    </a>
+    <a href="https://django-rest-framework.org" target="_blank">
+      <img src="https://shields.io" alt="Django REST Framework" />
+    </a>
+    <a href="https://mysql.com" target="_blank">
+      <img src="https://shields.io" alt="SQL" />
+    </a>
+  </p>
+  <p>
+    <a href="https://mozilla.org" target="_blank">
+      <img src="https://shields.io" alt="JavaScript" />
+    </a>
+    <a href="https://react.dev" target="_blank">
+      <img src="https://shields.io" alt="React.js Basic" />
+    </a>
+    <a href="https://mozilla.org" target="_blank">
+      <img src="https://shields.io" alt="HTML5" />
+    </a>
+    <a href="https://mozilla.org" target="_blank">
+      <img src="https://shields.io" alt="CSS3" />
+    </a>
+    <a href="https://git-scm.com" target="_blank">
+      <img src="https://shields.io" alt="Git and GitHub" />
+    </a>
+  </p>
+</div>
 
 <br/>
 
-**Frameworks &amp; Markup**  
-<a href="https://react.dev/"><img src="https://img.shields.io/badge/React-090014?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/></a>
-<a href="https://www.djangoproject.com/"><img src="https://img.shields.io/badge/Django-090014?style=for-the-badge&logo=django&logoColor=44B78B" alt="Django"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-090014?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-090014?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3"/></a>
+<!-- Neon Divider -->
+<a href="https://github.com/vankelakeerthi03/MedEase" target="_blank">
+  <img src="https://vercel.app" width="100%" alt="Neon Divider" />
+</a>
 
+<!-- Featured Project Card Section -->
+<div align="center">
+  <h3><a href="https://github.com/vankelakeerthi03/MedEase" target="_blank">🚀 FEATURED PROJECT</a></h3>
+
+  <!-- Clickable Dark Neon Project Card (Opens MedEase Repository) -->
+  <a href="https://github.com/vankelakeerthi03/MedEase" target="_blank">
+    <img src="https://vercel.app" alt="MedEase GitHub Repository Card" />
+  </a>
 </div>
 
----
-
-## 🚀 Featured Projects
+<br/>
 
 <table>
   <tr>
-    <td valign="top">
-      <h3>💊 MedEase – Online Medicine Shopping Platform</h3>
+    <td width="100%" valign="top">
+      <h4><a href="https://github.com/vankelakeerthi03/MedEase" target="_blank">💊 MedEase — Online Pharmacy Platform</a></h4>
       <p>
-        An online pharmacy platform designed for browsing medicines, managing carts, placing orders, and tracking deliveries.
+        An online pharmacy web application built to streamline medicine discovery, cart management, checkout, and order tracking.
       </p>
       <ul>
-        <li><strong>Catalog &amp; Discovery:</strong> Medicine browsing and search</li>
-        <li><strong>Accounts:</strong> User authentication</li>
-        <li><strong>Commerce Flow:</strong> Shopping cart, checkout, and pharmacy order management</li>
-        <li><strong>Fulfillment:</strong> Order tracking</li>
+        <li><b>Frontend:</b> Responsive medicine catalog, search, shopping cart, and order tracking UI built with <b>React.js</b></li>
+        <li><b>Backend API:</b> User authentication, inventory endpoints, and order lifecycle management powered by <b>Django & Django REST Framework</b></li>
+        <li><b>Database:</b> Structured relational data modeling in <b>SQL</b> for users, medicines, carts, and orders</li>
       </ul>
       <p>
-        <a href="https://github.com/vankelakeerthi03/MedEase">
-          <img src="https://img.shields.io/badge/VIEW_SOURCE_CODE-FF2E93?style=for-the-badge&logo=github&logoColor=white" alt="View Source Code"/>
+        <a href="https://github.com/vankelakeerthi03/MedEase" target="_blank">
+          <img src="https://shields.io" alt="View MedEase Source Code" />
+        </a>
+        &nbsp;
+        <a href="https://vercel.app" target="_blank">
+          <img src="https://shields.io" alt="MedEase Backend Deployment" />
         </a>
       </p>
     </td>
-    <td width="240" valign="top">
-      <h4>Stack</h4>
-      <code>Python</code> <code>Django</code><br/>
-      <code>React</code> <code>SQL</code>
-      <br/><br/>
-      <details>
-        <summary><strong>Interview Highlights</strong></summary>
-        <br/>
-        • Auth &amp; session/token flow<br/>
-        • Cart-to-order relational schema<br/>
-        • Order status transitions
-      </details>
-    </td>
   </tr>
 </table>
 
 <br/>
 
-<table>
-  <tr>
-    <td valign="top">
-      <h3>🌾 Farmer Web Application</h3>
-      <p>
-        A web application built to support agricultural workflows and practical day-to-day user interactions.
-      </p>
-      <p>
-        <em>Update the repo link once published on GitHub.</em>
-      </p>
-    </td>
-    <td width="240" valign="top">
-      <h3>📇 Smart Contact Manager</h3>
-      <p>
-        A contact management app focused on organized CRUD operations, search, and clean UI workflows.
-      </p>
-      <p>
-        <em>Update the repo link once published on GitHub.</em>
-      </p>
-    </td>
-  </tr>
-</table>
+<!-- Neon Divider -->
+<a href="https://github.com/vankelakeerthi03" target="_blank">
+  <img src="https://vercel.app" width="100%" alt="Neon Divider" />
+</a>
 
-### 🧱 MedEase Architecture
+<!-- Dark Neon GitHub Analytics Section -->
+<div align="center">
+  <h3><a href="https://github.com/vankelakeerthi03" target="_blank">📊 GITHUB ACTIVITY & STATS</a></h3>
+  <p>
+    <a href="https://github.com/vankelakeerthi03" target="_blank">
+      <img src="https://vercel.app" height="170" alt="Keerthi Vankela GitHub Stats" />
+    </a>
+    &nbsp;
+    <a href="https://github.com/vankelakeerthi03" target="_blank">
+      <img src="https://vercel.app" height="170" alt="Top Languages" />
+    </a>
+  </p>
+  <p>
+    <a href="https://github.com/vankelakeerthi03" target="_blank">
+      <img src="https://demolab.com" alt="GitHub Streak Stats" />
+    </a>
+  </p>
+</div>
 
-```mermaid
-flowchart LR
-    UI["React Frontend<br/>Browse · Search · Cart · Tracking"]
-    API["Django / DRF Backend<br/>Auth · Orders · Inventory API"]
-    DB["SQL Database<br/>Users · Medicines · Cart · Orders"]
+<br/>
 
-    UI <-->|"REST / JSON"| API
-    API <-->|"ORM Queries"| DB
+<!-- Footer Wave Banner (Clickable -> Portfolio) -->
+<div align="center">
+  <a href="https://vankelakeerthi03.github.io/" target="_blank">
+    <img src="https://vercel.app" width="100%" alt="Keerthi Vankela Footer Banner" />
+  </a>
+</div>
