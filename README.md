@@ -1,25 +1,26 @@
 <div align="center">
 
-<!-- ===== TOP FULL BACKGROUND ===== -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,6,10,20,30&height=340&section=header&text=KEERTHI%20VANKELA&fontSize=62&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20AI%20%7C%20Creative%20Builder&descAlignY=58&descAlign=50" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,6,10,20,30&height=260&section=header&text=KEERTHI%20VANKELA&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20%7C%20Creative%20Builder&descAlignY=58&descAlign=50" width="100%" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=800&color=FF2E9A&center=true&vCenter=true&width=680&lines=Hello+World+%F0%9F%91%8B+I%27m+Keerthi;Dark+Mode+%7C+Neon+Vibes+%7C+Clean+Code;Python+%7C+JavaScript+%7C+React+%7C+AI" />
+<img src="keerthi-neon-avatar.png" width="150" style="border-radius:50%;border:4px solid #FF2E9A;" alt="Keerthi" />
 
-<br/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=800&color=FF2E9A&center=true&vCenter=true&width=650&lines=Hello+%F0%9F%91%8B+I%27m+Keerthi;Dark+Mode+%7C+Neon+Vibes+%7C+Clean+Code;Python+%7C+JavaScript+%7C+React+%7C+AI" />
 
-<!-- HOVER BUTTONS -->
+<br/><br/>
+
 <a href="#-about-me"><img src="https://img.shields.io/badge/ABOUT_ME-8B5CF6?style=for-the-badge&logo=person&logoColor=white" /></a>
 <a href="#-skills--tech-stack"><img src="https://img.shields.io/badge/SKILLS-FF2E9A?style=for-the-badge&logo=code&logoColor=white" /></a>
 <a href="#-featured-projects"><img src="https://img.shields.io/badge/PROJECTS-00FFC8?style=for-the-badge&logo=rocket&logoColor=black" /></a>
 <a href="#-github-stats"><img src="https://img.shields.io/badge/STATS-A855F7?style=for-the-badge&logo=github&logoColor=white" /></a>
 <a href="#-lets-connect"><img src="https://img.shields.io/badge/CONTACT-FF2E9A?style=for-the-badge&logo=mail&logoColor=white" /></a>
 
+<br/><br/>
+<img src="https://komarev.com/ghpvc/?username=vankelakeerthi03&label=PROFILE+VIEWS&color=FF2E9A&style=for-the-badge" />
+<img src="https://img.shields.io/badge/Open_To-Work_And_Collab-00FFC8?style=for-the-badge&logo=handshake&logoColor=black" />
+
 </div>
 
-<!-- ===== BACKGROUND STRIP 1 ===== -->
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,6,10,20&height=80&section=header" width="100%" />
-</div>
+---
 
 ## 💜 About Me
 
@@ -50,10 +51,7 @@ Hi, I'm **Keerthi Vankela** — Full Stack Developer. Frontend, Backend, AI anni
 </tr>
 </table>
 
-<!-- ===== BACKGROUND STRIP 2 ===== -->
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,10,15,25&height=80&section=header" width="100%" />
-</div>
+---
 
 ## 🛠️ Skills & Tech Stack
 
@@ -83,28 +81,18 @@ Hi, I'm **Keerthi Vankela** — Full Stack Developer. Frontend, Backend, AI anni
 | **HTML / CSS** | ⭐⭐⭐⭐⭐ | Neon UI, Responsive |
 | **React** | ⭐⭐⭐⭐ | Modern Frontend |
 
-<!-- ===== BACKGROUND STRIP 3 ===== -->
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,6,10,20&height=80&section=header" width="100%" />
-</div>
+---
 
 ## 🚀 Featured Projects
 
-<div align="center">
-
 | Project | What It Does | Tech | Link |
 | :--- | :--- | :--- | :--- |
-| **🌌 Neon Portfolio** | Premium dark neon profile | Markdown, SVG | [View Repo](https://github.com/vankelakeerthi03/vankelakeerthi03) |
+| **🌌 Neon Portfolio** | Premium dark neon profile | HTML, CSS, SVG | [View Repo](https://github.com/vankelakeerthi03/vankelakeerthi03) |
 | **🤖 AI Assistant App** | Smart AI chat / automation | Python, OpenAI API | [View Repo](https://github.com/vankelakeerthi03) |
 | **💻 Web App Project** | Full-stack responsive app | React, Node.js | [View Repo](https://github.com/vankelakeerthi03) |
 | **📊 Data Mini Project** | Data + real problem solving | Python, SQL | [View Repo](https://github.com/vankelakeerthi03) |
 
-</div>
-
-<!-- ===== BACKGROUND STRIP 4 ===== -->
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,10,15,25&height=80&section=header" width="100%" />
-</div>
+---
 
 ## 📊 GitHub Stats
 
@@ -119,10 +107,7 @@ Hi, I'm **Keerthi Vankela** — Full Stack Developer. Frontend, Backend, AI anni
 
 </div>
 
-<!-- ===== BACKGROUND STRIP 5 ===== -->
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,6,10,20&height=80&section=header" width="100%" />
-</div>
+---
 
 ## 📩 Let's Connect
 
@@ -139,8 +124,7 @@ Hi, I'm **Keerthi Vankela** — Full Stack Developer. Frontend, Backend, AI anni
 
 <br/><br/>
 
-<!-- ===== BOTTOM FULL BACKGROUND ===== -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,6,10,20,30&height=180&section=footer&text=Thanks%20for%20visiting!&fontSize=34&fontColor=FFFFFF&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,6,10,20,30&height=150&section=footer&text=Thanks%20for%20visiting!&fontSize=32&fontColor=FFFFFF&animation=fadeIn" width="100%" />
 
 **⭐ Profile nachithe star ivvu!**
 
