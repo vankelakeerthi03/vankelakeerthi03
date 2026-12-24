@@ -1,7 +1,6 @@
-
 <div align="center">
 
-<a href="https://vankelakeerthi03.github.io/">
+<a href="https://keerthi-vankela.vercel.app/">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2CBF,50:FF2E93,100:140428&height=200&section=header&text=KEERTHI%20VANKELA&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20B.Tech%20CSE%202026&descAlignY=60" width="100%" alt="Keerthi Vankela Header"/>
 </a>
 
@@ -10,7 +9,7 @@
 </a>
 
 <p>
-<a href="https://vankelakeerthi03.github.io/">
+<a href="https://keerthi-vankela.vercel.app/">
 <img src="https://img.shields.io/badge/LIVE_PORTFOLIO-FF2E93?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
 </a>
 <a href="https://github.com/vankelakeerthi03">
@@ -182,7 +181,7 @@ An online pharmacy web application designed to simplify medicine discovery, shop
 
 <div align="center">
 
-<a href="https://vankelakeerthi03.github.io/">
+<a href="https://keerthi-vankela.vercel.app/">
 <img src="https://img.shields.io/badge/PORTFOLIO-FF2E93?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
 </a>
 
@@ -198,7 +197,7 @@ An online pharmacy web application designed to simplify medicine discovery, shop
 
 <div align="center">
 
-<a href="https://vankelakeerthi03.github.io/">
+<a href="https://keerthi-vankela.vercel.app/">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:140428,50:7B2CBF,100:FF2E93&height=120&section=footer" width="100%" alt="Footer Banner"/>
 </a>
 
