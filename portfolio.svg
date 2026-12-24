@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 420 900 1290" width="900" height="1290" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<style>.a{animation:d 14s ease-in-out infinite alternate}.p{animation:u 9s linear infinite}.card{fill:#ffffff14;stroke:url(#g);stroke-width:2.5;animation:gl 4s ease-in-out infinite alternate}
+@keyframes d{to{transform:translate(130px,90px)}}@keyframes u{0%{transform:translateY(60px);opacity:0}30%{opacity:1}100%{transform:translateY(-140px);opacity:0}}@keyframes gl{from{stroke-opacity:.45}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff3fb4"/><stop offset=".5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+<radialGradient id="b0"><stop stop-color="#8b22e0"/><stop offset="1" stop-color="#8b22e0" stop-opacity="0"/></radialGradient>
+<radialGradient id="b1"><stop stop-color="#d0187f"/><stop offset="1" stop-color="#d0187f" stop-opacity="0"/></radialGradient>
+<radialGradient id="b2"><stop stop-color="#1760d8"/><stop offset="1" stop-color="#1760d8" stop-opacity="0"/></radialGradient>
+<clipPath id="f"><rect y="420" width="900" height="1290" rx="30"/></clipPath></defs><g clip-path="url(#f)"><rect width="900" height="1710" fill="#1b0840"/>
+<circle class="a" style="animation-delay:-0s" cx="120" cy="150" r="380" fill="url(#b0)"/>
+<circle class="a" style="animation-delay:-3s" cx="780" cy="320" r="380" fill="url(#b1)"/>
+<circle class="a" style="animation-delay:-6s" cx="200" cy="800" r="380" fill="url(#b2)"/>
+<circle class="a" style="animation-delay:-9s" cx="720" cy="1000" r="380" fill="url(#b0)"/>
+<circle class="a" style="animation-delay:-12s" cx="150" cy="1450" r="380" fill="url(#b1)"/>
+<circle class="a" style="animation-delay:-15s" cx="750" cy="1550" r="380" fill="url(#b2)"/>
+<circle class="p" style="animation-delay:-2.9s" cx="164" cy="908" r="3.1" fill="#ff7ad0"/>
+<circle class="p" style="animation-delay:-5.7s" cx="606" cy="226" r="2.9" fill="#fff"/>
+<circle class="p" style="animation-delay:-3.4s" cx="570" cy="1558" r="1.7" fill="#ff7ad0"/>
+<circle class="p" style="animation-delay:-7.9s" cx="756" cy="1019" r="2.2" fill="#ff7ad0"/>
+<circle class="p" style="animation-delay:-5.3s" cx="603" cy="1034" r="1.7" fill="#ff7ad0"/>
+<circle class="p" style="animation-delay:-3.2s" cx="635" cy="339" r="2.7" fill="#7df9ff"/>
+<circle class="p" style="animation-delay:-6.4s" cx="377" cy="1498" r="3.7" fill="#7df9ff"/>
+<circle class="p" style="animation-delay:-8.6s" cx="717" cy="1155" r="3.9" fill="#ff7ad0"/>
+<circle class="p" style="animation-delay:-3.1s" cx="63" cy="309" r="1.5" fill="#7df9ff"/>
+<circle class="p" style="animation-delay:-8.9s" cx="487" cy="1083" r="2.7" fill="#ff7ad0"/>
+<circle class="p" style="animation-delay:-8.8s" cx="103" cy="1525" r="3.6" fill="#c4a6ff"/>
+<circle class="p" style="animation-delay:-3.2s" cx="39" cy="157" r="3.5" fill="#fff"/>
+<circle class="p" style="animation-delay:-1.8s" cx="649" cy="1349" r="3.6" fill="#fff"/>
+<circle class="p" style="animation-delay:-4.2s" cx="771" cy="273" r="3.3" fill="#7df9ff"/>
+<text x="450" y="492" font-size="68" fill="url(#g)" font-weight="800" text-anchor="middle">Keerthi Vankela</text>
+<text x="450" y="536" font-size="29" fill="#c9f3ff" font-weight="600" text-anchor="middle">Software Developer · CSE Graduate 2026</text>
+<text x="450" y="578" font-size="22" fill="#86efac" font-weight="400" text-anchor="middle">● Open to opportunities</text>
+<text x="450" y="650" font-size="36" fill="#ff8fd4" font-weight="800" text-anchor="middle">About Me</text>
+<rect class="card" x="50" y="675" width="800" height="130" rx="24"/>
+<text x="450" y="730" font-size="24" fill="#fff" font-weight="400" text-anchor="middle">Computer Science graduate who enjoys learning new</text>
+<text x="450" y="766" font-size="24" fill="#fff" font-weight="400" text-anchor="middle">technologies and building web applications.</text>
+<text x="450" y="875" font-size="36" fill="#ff8fd4" font-weight="800" text-anchor="middle">Skills</text>
+<rect class="card" x="50" y="900" width="254" height="76" rx="24"/>
+<text x="177" y="948" font-size="25" fill="#fff" font-weight="700" text-anchor="middle">Python</text>
+<rect class="card" x="323" y="900" width="254" height="76" rx="24"/>
+<text x="450" y="948" font-size="25" fill="#fff" font-weight="700" text-anchor="middle">SQL</text>
+<rect class="card" x="596" y="900" width="254" height="76" rx="24"/>
+<text x="723" y="948" font-size="25" fill="#fff" font-weight="700" text-anchor="middle">JavaScript</text>
+<rect class="card" x="50" y="995" width="254" height="76" rx="24"/>
+<text x="177" y="1043" font-size="25" fill="#fff" font-weight="700" text-anchor="middle">React.js (Basic)</text>
+<rect class="card" x="323" y="995" width="254" height="76" rx="24"/>
+<text x="450" y="1043" font-size="25" fill="#fff" font-weight="700" text-anchor="middle">HTML</text>
+<rect class="card" x="596" y="995" width="254" height="76" rx="24"/>
+<text x="723" y="1043" font-size="25" fill="#fff" font-weight="700" text-anchor="middle">CSS</text>
+<text x="450" y="1140" font-size="36" fill="#ff8fd4" font-weight="800" text-anchor="middle">Featured Project</text>
+<rect class="card" x="50" y="1165" width="800" height="190" rx="24"/>
+<text x="450" y="1220" font-size="34" fill="#fff" font-weight="800" text-anchor="middle">💊 MedEase</text>
+<text x="450" y="1262" font-size="24" fill="#c9f3ff" font-weight="400" text-anchor="middle">Online Pharmacy Platform</text>
+<text x="450" y="1315" font-size="22" fill="#ffb3e0" font-weight="600" text-anchor="middle">Django · Django REST Framework · React</text>
+<text x="450" y="1425" font-size="36" fill="#ff8fd4" font-weight="800" text-anchor="middle">Experience and Education</text>
+<rect class="card" x="50" y="1450" width="390" height="210" rx="24"/>
+<rect class="card" x="460" y="1450" width="390" height="210" rx="24"/>
+<text x="245" y="1502" font-size="26" fill="#7df9ff" font-weight="700" text-anchor="middle">Internship</text>
+<text x="245" y="1548" font-size="23" fill="#fff" font-weight="400" text-anchor="middle">Full Stack Development</text>
+<text x="245" y="1584" font-size="23" fill="#fff" font-weight="400" text-anchor="middle">SmartBridge Educational</text>
+<text x="245" y="1620" font-size="23" fill="#fff" font-weight="400" text-anchor="middle">Services</text>
+<text x="655" y="1502" font-size="26" fill="#7df9ff" font-weight="700" text-anchor="middle">B.Tech CSE · 78%</text>
+<text x="655" y="1548" font-size="23" fill="#fff" font-weight="400" text-anchor="middle">KLM College of</text>
+<text x="655" y="1584" font-size="23" fill="#fff" font-weight="400" text-anchor="middle">Engineering for Women</text>
+<text x="655" y="1620" font-size="23" fill="#fff" font-weight="400" text-anchor="middle">2022–2026</text>
+</g></svg>
