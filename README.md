@@ -1,27 +1,28 @@
- <div align="center">
+ 
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,40:54158C,100:FF2E93&height=220&section=header&text=KEERTHI%20VANKELA&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20CSE%20GRADUATE&descSize=16&descAlignY=60" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,45:54158C,100:FF2E93&height=220&section=header&text=KEERTHI%20VANKELA&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20CSE%20GRADUATE&descSize=16&descAlignY=60" width="100%"/>
 
 <br/>
 
-<img src="keerthi-neon-avatar.png" width="220" alt="Keerthi Vankela"/>
+<img src="keerthi-neon-avatar.png" width="200" alt="Keerthi Vankela"/>
 
 # ✨ Hi, I'm Keerthi Vankela
 
 ### Aspiring Software Developer | B.Tech CSE Graduate
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=700&color=FF4DA6&center=true&vCenter=true&width=600&lines=Python+%7C+SQL+%7C+JavaScript;Frontend+Development+Enthusiast;Exploring+Django+Backend+Development;Building+Real-World+Applications" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=700&color=FF4DA6&center=true&vCenter=true&width=600&lines=Python+%7C+SQL+%7C+JavaScript;Frontend+Development+Enthusiast;Exploring+Django+Backend+Development;Building+Real-World+Applications"/>
 
 <br/>
 
 <a href="https://vankelakeerthi03.github.io/">
-<img src="https://img.shields.io/badge/🌐_MY_PORTFOLIO-FF2E93?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MY_PORTFOLIO-FF2E93?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 <a href="mailto:vankelakeerthi0313@gmail.com">
-<img src="https://img.shields.io/badge/✉️_EMAIL-7B2CBF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/EMAIL-7B2CBF?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 <a href="https://github.com/vankelakeerthi03">
-<img src="https://img.shields.io/badge/GITHUB-171515?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GITHUB-171515?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
@@ -42,14 +43,14 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,mysql,js,html,css,react,django,git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,mysql,js,html,css,react,django,git,github,vscode&theme=dark"/>
 
 <br/><br/>
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
 
 </div>
 
@@ -70,6 +71,7 @@
 An online pharmacy application that helps users browse medicines, manage carts, place orders and track deliveries.
 
 **Key Features**
+
 - Medicine browsing and search
 - User authentication
 - Shopping cart and checkout
@@ -79,7 +81,7 @@ An online pharmacy application that helps users browse medicines, manage carts, 
 <div align="center">
 
 <a href="https://github.com/vankelakeerthi03/MedEase">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-FF2E93?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-FF2E93?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
@@ -99,10 +101,12 @@ An online pharmacy application that helps users browse medicines, manage carts, 
 ## 🏆 EXPERIENCE & CERTIFICATIONS
 
 **Full Stack Development Internship**
+
 - SmartBridge Educational Services
 - 6 Months | 240 Hours
 
 **Quantum Fundamentals**
+
 - Qubitech / WISER / Amaravati Quantum Valley
 - 4 Weeks | 1 Credit
 
@@ -134,13 +138,14 @@ An online pharmacy application that helps users browse medicines, manage carts, 
 <a href="mailto:vankelakeerthi0313@gmail.com">
 <img src="https://img.shields.io/badge/EMAIL-7B2CBF?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
+<a href="https://github.com/vankelakeerthi03">
+<img src="https://img.shields.io/badge/GITHUB-171515?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 <br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2E93,50:54158C,100:090014&height=120&section=footer"/>
 
-### ✨ Thanks for visiting my profile! ✨
-
-<sub>Keep Learning • Keep Building • Keep Growing</sub>
+### ✨ Keep Learning • Keep Building • Keep Growing ✨
 
 </div>
