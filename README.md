@@ -1,127 +1,92 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E1065,35:7C3AED,70:DB2777,100:2563EB&height=230&section=header&text=KEERTHI%20VANKELA&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Software%20Developer%20%7C%20CSE%20Graduate&descSize=21&descAlignY=58&animation=fadeIn" width="100%" alt="Keerthi Vankela, Software Developer and CSE Graduate" />
+<a href="https://vankelakeerthi03.github.io/"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0514,45:3B0764,75:86198F,100:DB2777&height=230&text=Keerthi%20Vankela&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=Software%20Developer%20%7C%20B.Tech%20CSE%20Graduate%202026&descSize=19&descAlignY=58&animation=fadeIn" alt="Keerthi Vankela, Software Developer" width="100%" /></a>
 
-<img src="keerthi-neon-avatar.png" width="230" alt="Keerthi Vankela" />
+<a href="https://github.com/vankelakeerthi03"><img src="keerthi-neon-avatar.png" alt="Keerthi Vankela on GitHub" width="220" /></a>
 
-<br />
+<a href="https://vankelakeerthi03.github.io/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=900&color=FF4FD8&background=0B0514&center=true&vCenter=true&width=520&height=55&lines=Software+Developer;Python+%7C+SQL+%7C+JavaScript;Building+Web+Applications" alt="Software Developer" /></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2800&pause=900&color=D946EF&center=true&vCenter=true&width=520&height=50&lines=Software+Developer;Python+Programmer;Web+Developer" alt="Software Developer, Python Programmer, Web Developer" />
-
-<br />
-
-<a href="https://keerthi-vankela.vercel.app/"><img src="https://img.shields.io/badge/VISIT%20MY%20PORTFOLIO-DB2777?style=for-the-badge&logo=vercel&logoColor=white" alt="VISIT MY PORTFOLIO" height="42" /></a>
-<a href="https://github.com/vankelakeerthi03"><img src="https://img.shields.io/badge/GITHUB-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="GITHUB" height="42" /></a>
-<a href="mailto:vankelakeerthi0313@gmail.com"><img src="https://img.shields.io/badge/EMAIL%20ME-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="EMAIL ME" height="42" /></a>
+<a href="https://vankelakeerthi03.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-831843?style=for-the-badge&logo=githubpages&logoColor=FF7AE0&labelColor=0B0514" alt="PORTFOLIO" height="40" /></a>
+<a href="https://github.com/vankelakeerthi03"><img src="https://img.shields.io/badge/GITHUB-3B0764?style=for-the-badge&logo=github&logoColor=FF7AE0&labelColor=0B0514" alt="GITHUB" height="40" /></a>
+<a href="mailto:vankelakeerthi0313@gmail.com"><img src="https://img.shields.io/badge/EMAIL%20ME-4C1D95?style=for-the-badge&logo=gmail&logoColor=FF7AE0&labelColor=0B0514" alt="EMAIL ME" height="40" /></a>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,35:7C3AED,70:D946EF,100:EC4899&height=4&section=header" width="100%" alt="" />
+<a href="https://vankelakeerthi03.github.io/"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0514,30:7C3AED,50:FF2BD6,70:7C3AED,100:0B0514&height=3" alt="divider" width="100%" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:7C3AED,50:DB2777,100:2563EB&height=70&text=About%20Me&fontSize=30&fontColor=ffffff" width="100%" alt="About Me" />
+<a href="https://vankelakeerthi03.github.io/"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0514,50:2E1065,100:0B0514&height=64&text=About%20Me&fontSize=30&fontColor=FF4FD8&stroke=A855F7&strokeWidth=1" alt="About Me" width="100%" /></a>
 
 <div align="center">
 
-### I turn ideas into web applications 🚀
-
-I am a **2026 B.Tech Computer Science graduate** interested in **software development and web technologies**.
-
-<table>
-<tr>
-<td align="center" width="33%"><h3>🎓</h3><img src="https://img.shields.io/badge/CSE%20GRADUATE-7C3AED?style=for-the-badge" alt="CSE GRADUATE" /><br /><sub>B.Tech, 2022–2026</sub></td>
-<td align="center" width="33%"><h3>💻</h3><img src="https://img.shields.io/badge/SOFTWARE%20DEV-DB2777?style=for-the-badge" alt="SOFTWARE DEV" /><br /><sub>Python and problem solving</sub></td>
-<td align="center" width="33%"><h3>🌐</h3><img src="https://img.shields.io/badge/WEB%20TECH-2563EB?style=for-the-badge" alt="WEB TECH" /><br /><sub>Building for the web</sub></td>
-</tr>
-</table>
+<a href="https://vankelakeerthi03.github.io/"><img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B0514,50:3B0764,100:831843&height=130&text=B.Tech%20CSE%20Graduate%20·%202026&fontSize=28&fontColor=FF7AE0&fontAlignY=42&desc=I%20enjoy%20building%20web%20applications%20and%20learning%20new%20technologies&descSize=15&descAlignY=70" alt="B.Tech CSE Graduate · 2026: I enjoy building web applications and learning new technologies" width="100%" /></a>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,35:7C3AED,70:D946EF,100:EC4899&height=4&section=header" width="100%" alt="" />
+<a href="https://github.com/vankelakeerthi03"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0514,30:7C3AED,50:FF2BD6,70:7C3AED,100:0B0514&height=3" alt="divider" width="100%" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:7C3AED,50:DB2777,100:2563EB&height=70&text=Tech%20Skills&fontSize=30&fontColor=ffffff" width="100%" alt="Tech Skills" />
+<a href="https://github.com/vankelakeerthi03"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0514,50:2E1065,100:0B0514&height=64&text=Tech%20Stack&fontSize=30&fontColor=FF4FD8&stroke=A855F7&strokeWidth=1" alt="Tech Stack" width="100%" /></a>
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Python-2563EB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/SQL-7C3AED?style=for-the-badge" alt="SQL" />
-<img src="https://img.shields.io/badge/JavaScript-C026D3?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
-<img src="https://img.shields.io/badge/React.js-0891B2?style=for-the-badge&logo=react&logoColor=white" alt="React.js" />
-<img src="https://img.shields.io/badge/HTML5-DB2777?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-4F46E5?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" />
-<img src="https://img.shields.io/badge/Django-5B21B6?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
+<a href="https://docs.python.org/3/"><img src="https://img.shields.io/badge/Python-1A0B2E?style=for-the-badge&logo=python&logoColor=FF4FD8" alt="Python" height="38" /></a>
+<a href="https://www.w3schools.com/sql/"><img src="https://img.shields.io/badge/SQL-1A0B2E?style=for-the-badge&logo=sqlite&logoColor=FF4FD8" alt="SQL" height="38" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-1A0B2E?style=for-the-badge&logo=javascript&logoColor=FF4FD8" alt="JavaScript" height="38" /></a>
+<a href="https://react.dev/"><img src="https://img.shields.io/badge/React.js%20(Basic)-1A0B2E?style=for-the-badge&logo=react&logoColor=FF4FD8" alt="React.js (Basic)" height="38" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML-1A0B2E?style=for-the-badge&logo=html5&logoColor=FF4FD8" alt="HTML" height="38" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS-1A0B2E?style=for-the-badge&logo=css&logoColor=FF4FD8" alt="CSS" height="38" /></a>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,35:7C3AED,70:D946EF,100:EC4899&height=4&section=header" width="100%" alt="" />
+<a href="https://github.com/vankelakeerthi03/MedEase"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0514,30:7C3AED,50:FF2BD6,70:7C3AED,100:0B0514&height=3" alt="divider" width="100%" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:7C3AED,50:DB2777,100:2563EB&height=70&text=Featured%20Project&fontSize=30&fontColor=ffffff" width="100%" alt="Featured Project" />
+<a href="https://github.com/vankelakeerthi03/MedEase"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0514,50:2E1065,100:0B0514&height=64&text=Featured%20Project&fontSize=30&fontColor=FF4FD8&stroke=A855F7&strokeWidth=1" alt="Featured Project" width="100%" /></a>
 
 <div align="center">
 
-<a href="https://medease-frontend-zeta.vercel.app/"><img src="https://capsule-render.vercel.app/api?type=soft&color=0:4C1D95,50:BE185D,100:1D4ED8&height=180&text=MedEase&fontSize=62&fontColor=ffffff&fontAlignY=42&desc=Online%20Pharmacy%20Platform&descSize=22&descAlignY=72" width="100%" alt="MedEase, Online Pharmacy Platform" /></a>
+<a href="https://github.com/vankelakeerthi03/MedEase"><img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B0514,50:3B0764,100:831843&height=200&text=MedEase&fontSize=60&fontColor=FF7AE0&stroke=A855F7&strokeWidth=1&fontAlignY=36&desc=Online%20Pharmacy%20Platform&descSize=22&descAlignY=65" alt="MedEase, Online Pharmacy Platform" width="100%" /></a>
 
-### 💊 MedEase – Online Pharmacy Platform
+<a href="https://github.com/vankelakeerthi03/MedEase"><img src="https://img.shields.io/badge/BUILT%20WITH-Django%20%C2%B7%20Django%20REST%20Framework%20%C2%B7%20React-6B21A8?style=for-the-badge&labelColor=0B0514" alt="Built with Django, Django REST Framework and React" /></a>
 
-A healthcare web application that makes medicine discovery, shopping and order tracking easier.
-
-<img src="https://img.shields.io/badge/Python-2563EB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/Django-5B21B6?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-<img src="https://img.shields.io/badge/React.js-0891B2?style=for-the-badge&logo=react&logoColor=white" alt="React.js" />
-<img src="https://img.shields.io/badge/JavaScript-C026D3?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
-<img src="https://img.shields.io/badge/SQL-7C3AED?style=for-the-badge" alt="SQL" />
-
-<a href="https://medease-frontend-zeta.vercel.app/"><img src="https://img.shields.io/badge/LIVE%20DEMO-EC4899?style=for-the-badge&logo=vercel&logoColor=white" alt="LIVE DEMO" height="38" /></a>
-<a href="https://github.com/vankelakeerthi03/MedEase"><img src="https://img.shields.io/badge/VIEW%20SOURCE-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="VIEW SOURCE" height="38" /></a>
+<a href="https://github.com/vankelakeerthi03/MedEase"><img src="https://img.shields.io/badge/VIEW%20REPOSITORY-831843?style=for-the-badge&logo=github&logoColor=FF7AE0&labelColor=0B0514" alt="VIEW REPOSITORY" height="40" /></a>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,35:7C3AED,70:D946EF,100:EC4899&height=4&section=header" width="100%" alt="" />
+<a href="https://github.com/vankelakeerthi03"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0514,30:7C3AED,50:FF2BD6,70:7C3AED,100:0B0514&height=3" alt="divider" width="100%" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:7C3AED,50:DB2777,100:2563EB&height=70&text=Education%20and%20Experience&fontSize=30&fontColor=ffffff" width="100%" alt="Education and Experience" />
+<a href="https://vankelakeerthi03.github.io/"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0514,50:2E1065,100:0B0514&height=64&text=Experience%20and%20Education&fontSize=30&fontColor=FF4FD8&stroke=A855F7&strokeWidth=1" alt="Experience and Education" width="100%" /></a>
 
 <div align="center">
 
-| 🎓 Education | Details | Score |
-|:--|:--|:--:|
-| **B.Tech, Computer Science and Engineering** | KLM College of Engineering for Women, 2022–2026 | <img src="https://img.shields.io/badge/78%25-DB2777?style=for-the-badge" alt="78%" /> |
-| **Intermediate** | Higher secondary education | <img src="https://img.shields.io/badge/70%25-7C3AED?style=for-the-badge" alt="70%" /> |
-| **SSC** | Secondary school education | <img src="https://img.shields.io/badge/98%25-2563EB?style=for-the-badge" alt="98%" /> |
+<a href="https://vankelakeerthi03.github.io/"><img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B0514,50:3B0764,100:831843&height=120&text=Full%20Stack%20Development%20Internship&fontSize=26&fontColor=FF7AE0&fontAlignY=42&desc=SmartBridge%20Educational%20Services&descSize=15&descAlignY=70" alt="Full Stack Development Internship: SmartBridge Educational Services" width="100%" /></a>
 
-<table>
-<tr>
-<td align="center" width="50%"><h3>💼 Internship</h3><b>Full Stack Development</b><br />SmartBridge Educational Services<br /><br /><img src="https://img.shields.io/badge/6%20MONTHS-C026D3?style=for-the-badge" alt="6 MONTHS" /> <img src="https://img.shields.io/badge/240%20HOURS-2563EB?style=for-the-badge" alt="240 HOURS" /></td>
-<td align="center" width="50%"><h3>🏅 Certification</h3><b>Quantum Fundamentals</b><br />Qubitech / WISER<br /><br /><img src="https://img.shields.io/badge/CERTIFIED-7C3AED?style=for-the-badge" alt="CERTIFIED" /></td>
-</tr>
-</table>
+<a href="https://vankelakeerthi03.github.io/"><img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B0514,50:3B0764,100:831843&height=120&text=B.Tech,%20Computer%20Science&fontSize=26&fontColor=FF7AE0&fontAlignY=42&desc=KLM%20College%20of%20Engineering%20for%20Women%20·%202022–2026%20·%2078%25&descSize=15&descAlignY=70" alt="B.Tech, Computer Science: KLM College of Engineering for Women · 2022–2026 · 78%" width="100%" /></a>
+
+<a href="https://vankelakeerthi03.github.io/"><img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B0514,50:3B0764,100:831843&height=120&text=Quantum%20Fundamentals&fontSize=26&fontColor=FF7AE0&fontAlignY=42&desc=Certification%20·%20Qubitech%20/%20WISER&descSize=15&descAlignY=70" alt="Quantum Fundamentals: Certification · Qubitech / WISER" width="100%" /></a>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,35:7C3AED,70:D946EF,100:EC4899&height=4&section=header" width="100%" alt="" />
+<a href="https://github.com/vankelakeerthi03"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0514,30:7C3AED,50:FF2BD6,70:7C3AED,100:0B0514&height=3" alt="divider" width="100%" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:7C3AED,50:DB2777,100:2563EB&height=70&text=GitHub%20Activity&fontSize=30&fontColor=ffffff" width="100%" alt="GitHub Activity" />
+<a href="https://github.com/vankelakeerthi03"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0514,50:2E1065,100:0B0514&height=64&text=GitHub%20Activity&fontSize=30&fontColor=FF4FD8&stroke=A855F7&strokeWidth=1" alt="GitHub Activity" width="100%" /></a>
 
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=vankelakeerthi03&show_icons=true&hide_border=true&bg_color=1E1035&title_color=F472B6&icon_color=60A5FA&text_color=EDE9FE&ring_color=D946EF" width="70%" alt="Keerthi's GitHub statistics" />
+<a href="https://github.com/vankelakeerthi03"><img src="https://github-stats-extended.vercel.app/api?username=vankelakeerthi03&show_icons=true&hide_border=true&bg_color=0B0514&title_color=FF4FD8&icon_color=A855F7&text_color=E9D5FF&ring_color=FF2BD6" alt="GitHub statistics" width="70%" /></a>
 
-<br /><br />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vankelakeerthi03&bg_color=1E1035&color=EDE9FE&line=D946EF&point=60A5FA&area=true&area_color=7C3AED&hide_border=true" width="100%" alt="Keerthi's contribution graph" />
+<a href="https://github.com/vankelakeerthi03"><img src="https://github-readme-activity-graph.vercel.app/graph?username=vankelakeerthi03&bg_color=0B0514&color=E9D5FF&line=FF2BD6&point=A855F7&area=true&area_color=6B21A8&hide_border=true" alt="Contribution graph" width="100%" /></a>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,35:7C3AED,70:D946EF,100:EC4899&height=4&section=header" width="100%" alt="" />
+<a href="mailto:vankelakeerthi0313@gmail.com"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0514,30:7C3AED,50:FF2BD6,70:7C3AED,100:0B0514&height=3" alt="divider" width="100%" /></a>
 
 <div align="center">
 
-## ✨ Let’s build something together ✨
+<a href="mailto:vankelakeerthi0313@gmail.com"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0514,50:2E1065,100:0B0514&height=64&text=Let's%20Connect&fontSize=30&fontColor=FF4FD8&stroke=A855F7&strokeWidth=1" alt="Let's Connect" width="100%" /></a>
 
-I’m open to opportunities and collaborations.
+<a href="https://vankelakeerthi03.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-831843?style=for-the-badge&logo=githubpages&logoColor=FF7AE0&labelColor=0B0514" alt="PORTFOLIO" height="40" /></a>
+<a href="https://github.com/vankelakeerthi03"><img src="https://img.shields.io/badge/GITHUB-3B0764?style=for-the-badge&logo=github&logoColor=FF7AE0&labelColor=0B0514" alt="GITHUB" height="40" /></a>
+<a href="mailto:vankelakeerthi0313@gmail.com"><img src="https://img.shields.io/badge/EMAIL%20ME-4C1D95?style=for-the-badge&logo=gmail&logoColor=FF7AE0&labelColor=0B0514" alt="EMAIL ME" height="40" /></a>
 
-<a href="https://keerthi-vankela.vercel.app/"><img src="https://img.shields.io/badge/VISIT%20MY%20PORTFOLIO-DB2777?style=for-the-badge&logo=vercel&logoColor=white" alt="VISIT MY PORTFOLIO" height="42" /></a>
-<a href="https://github.com/vankelakeerthi03"><img src="https://img.shields.io/badge/GITHUB-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="GITHUB" height="42" /></a>
-<a href="mailto:vankelakeerthi0313@gmail.com"><img src="https://img.shields.io/badge/EMAIL%20ME-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="EMAIL ME" height="42" /></a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,40:DB2777,70:7C3AED,100:2E1065&height=150&section=footer&text=Thanks%20for%20visiting!&fontSize=28&fontColor=ffffff&fontAlignY=68" width="100%" alt="Thanks for visiting" />
+<a href="https://vankelakeerthi03.github.io/"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:DB2777,35:86198F,65:3B0764,100:0B0514&height=130&section=footer&text=Thanks%20for%20visiting&fontSize=24&fontColor=ffffff&fontAlignY=70" alt="Thanks for visiting" width="100%" /></a>
 
 </div>
